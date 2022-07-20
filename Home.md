@@ -29,10 +29,33 @@ python3 cli.py apkid download-eded3bc3451011237ec5cfba1f723c41e6d46cfed5124ffd46
 # CLI Commands
 
 ## analyze
+
+xx
+
 ## apkid
+
+xx
+
 ## arsc
+
+xx
+
 ## axml
+
+xx
+
 ## decompile
+
+xx
+
 ## disassemble
+
+xx
+
 ## strace
+
+xx
+
 ## trace
+
+xx
