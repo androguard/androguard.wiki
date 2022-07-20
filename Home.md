@@ -5,10 +5,9 @@
 
 Androguard is intended to be launch directly without any particular installation, only the packages that we are using:
 
-`
-git clone https://github.com/androguard/androguard.git
-pip install -r requirements.txt
-`
+`git clone https://github.com/androguard/androguard.git`
+`pip install -r requirements.txt`
+
 
 You can now directly start to play with some APK !!
 
