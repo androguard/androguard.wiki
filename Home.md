@@ -30,34 +30,42 @@ python3 cli.py apkid download-eded3bc3451011237ec5cfba1f723c41e6d46cfed5124ffd46
 
 # CLI Commands
 
-## analyze
+The cli.py is the main and quickest entry points to play with Androguard. This tool is divided in different components.
 
-xx
+```
+python cli.py OPTIONS COMMAND OPTIONS
+```
+
+## analyze
+
+The 'analyze' command will directly bring you into the IPython session and provide some analyzed objects.
+
+```
+python cli.py  analyze test.apk
+```
 
 ## apkid
 
-xx
-
-## arsc
-
-xx
+## arsc
 
 ## axml
 
-xx
-
 ## decompile
 
-xx
+## disassemble
 
-## disassemble
+## strace
 
-xx
+The 'strace' command will directly analyze the provided APK, install it on the default connected phone and run it and start to trace all syscalls.
 
-## strace
+```
+python3 cli.py strace test.apk
+```
 
-xx
+## trace
 
-## trace
+The 'trace' command will directly analyze the provided APK, install it on the default connected phone and run it and start to trace all events specified in the modules list.
 
-xx
+```
+python3 cli.py trace test.apk -m "androguard/pentest/modules/**"
+```
