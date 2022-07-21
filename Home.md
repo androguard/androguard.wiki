@@ -91,3 +91,17 @@ python3 cli.py trace test.apk -m "androguard/pentest/modules/**"
 ## ARSC
 
 ## Pentest
+
+This module is able to talk to a frida-server and get packets (JSON) from it:
+* `timestamp` of the event
+* ` stacktrace` of the event :
+> 1. ` function` called (the Android API basically)
+> 2. ` callee` function (from where the API is called in the APK)
+* `payload` field which can handle a variable number of arguments, but where some are used like:
+> 1. `ret`  value if there is something interesting from the function
+
+All JS scripts loaded by frida is in the [modules](https://github.com/androguard/androguard/tree/master/androguard/pentest/modules) directory, but any other could be added easily. To send a packet from Frida -> Androguard, you need to use the function `agPacket` with a dict as argument (timestamp, stacktrace will be added automatically):
+```
+    agPacket({url: url}).send();
+
+```
