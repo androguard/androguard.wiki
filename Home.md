@@ -69,3 +69,17 @@ The 'trace' command will directly analyze the provided APK, install it on the de
 ```
 python3 cli.py trace test.apk -m "androguard/pentest/modules/**"
 ```
+
+# Developpers
+
+## APK
+
+## DEX
+
+## ODEX
+
+## AXML
+
+## ARSC
+
+## Pentest
