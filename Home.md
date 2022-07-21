@@ -78,6 +78,11 @@ The 'trace' command will directly analyze the provided APK, install it on the de
 python3 cli.py trace test.apk -m "androguard/pentest/modules/**"
 ```
 
+The list of modules via the `-m` option is using glob module so you can use any recursive directory. You can also specify multiples location like:
+```
+-m "androguard/pentest/modules/**" -m "MY_DIRECTORY/**" -m "ANOTHER_DIRECTORY/test.js"
+```
+
 # Developpers
 
 ## APK
