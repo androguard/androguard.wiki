@@ -7,7 +7,8 @@ Androguard is intended to be launch directly without any particular installation
 
 ```
 git clone https://github.com/androguard/androguard.git
-pip install -r requirements.txt
+cd androguard
+pip install .
 ```
 
 
