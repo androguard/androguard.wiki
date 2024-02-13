@@ -117,11 +117,15 @@ androguard axml minimal.apk
 <manifest xmlns:android=......
 ~~~~
 
-## cg
+## Call Graph
 The resurrected callgraph option that allows to create a call graph based on the data available from Analysis:
 ~~~~
 # androguard cg minimal.apk
 > creates a callgraph.gml
+~~~~
+NOTE: For visualizing callgraphs generated with 'androguard cg', install additional dependencies
+~~~~
+apt-get install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev
 ~~~~
 
 ## decompile
